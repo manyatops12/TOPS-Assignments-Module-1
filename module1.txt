@@ -1,0 +1,68 @@
+Module 1
+
+(1). Please break down the URLs listed below.
+
+ (list-out Protocol, Domain, TLD) .
+
+ https://www.flipkart.com/
+
+.com - TLD (Top level Domain)
+Flipkart - Domain
+Www - Sub Domain
+Https - Protocol
+
+https://www.irctc.co.in/
+
+.in - TLD (Top level Domain)
+ irctc.co - Domain
+www - Sub Domain
+https - Protocol
+ 
+https://www.allegro.pl/
+
+.pl - TLD (Top level Domain)
+Allegro - Domain
+www - Sub Domain
+https - Protocol
+
+
+https://www.johnlewispartnership.co.uk/ 
+
+.uk - TLD (Top level Domain)
+Johnlewis partnership.co - Domain
+www - Sub Domain
+https - Protocol
+
+
+https://www.uidai.gov.in/
+
+.in - TLD (Top level Domain)
+uidai.gov - Domain
+www - Sub Domain
+https - Protocol
+
+ 
+
+(2). What is HTTPS/SSL Update?
+
+ 
+
+(3). List out 10 famous browsers used worldwide. 
+
+Google
+Microsoft
+Safari
+Firefox
+Duckduckgo
+Opera
+UC browser
+
+
+
+
+
+(4). Create a Customer Persona & identify Brand Details for the given brands.
+
+ Brand : Disney+ Hotstar and 
+
+ Tata 1 MG
